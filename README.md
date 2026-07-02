@@ -1,51 +1,69 @@
-# TypeScript — Assessment 2: Advanced Type Engineering
+# TypeScript Advanced Assessment 2
 
-The follow-up to the basics assessment. This one tests whether you can *design*
-types, not just use them: generic constraints, utility types, mapped &
-conditional types, `unknown` with type guards, a typed reducer, async + a
-`Result` type, template-literal types, function overloads, and a capstone module.
+## Overview
+This repository contains my submission for the Advanced TypeScript Assessment 2.
 
-## Setup
+The assessment focuses on designing robust and type-safe applications using advanced TypeScript concepts. Throughout the assessment I applied strict typing principles without relying on `any` or unsafe type assertions.
+
+## Technologies Used
+- TypeScript
+- React
+- Vite
+- Node.js
+
+## Project Structure
+src/
+
+├── exercises/
+
+│   ├── 01-generic-constraints.ts
+
+│   ├── 02-utility-types.ts
+
+│   ├── 03-mapped-types.ts
+
+│   ├── 04-conditional-types.ts
+
+│   ├── 05-unknown-guards.ts
+
+│   ├── 06-state-machine.ts
+
+│   ├── 07-async-result.ts
+
+│   ├── 08-template-literals.ts
+
+│   ├── 09-overloads.ts
+
+│   └── 10-capstone-cart.ts
+
+├── tests/
+
+│   └── run-tests.ts
+
+├── App.tsx
+
+└── main.tsx
+
+## Getting Started
+
 ```bash
 npm install
+npm run dev
+npm run typecheck
+npm test
 ```
 
-## What to do
-Complete the files in `src/exercises/` **in order**:
-1. `01-generic-constraints.ts` — generic constraints, `keyof`, `T[K]`
-2. `02-utility-types.ts` — Partial, Pick, Omit, Record
-3. `03-mapped-types.ts` — write your own mapped types + key remapping
-4. `04-conditional-types.ts` — conditional types with `infer`
-5. `05-unknown-guards.ts` — `unknown` + user-defined type guards
-6. `06-state-machine.ts` — discriminated-union reducer with exhaustiveness
-7. `07-async-result.ts` — async typing + a generic `Result<T, E>`
-8. `08-template-literals.ts` — template literal types
-9. `09-overloads.ts` — function overloads
-10. `10-capstone-cart.ts` — type and build a pure shopping-cart module
+## Assessment Requirements
+- No `any`, no `as any`, no `@ts-ignore`
+- Strict TypeScript mode enabled
+- All 32 tests passing
+- Zero type errors
 
-Each spot to change is marked `// TODO`; replace each `___` with the correct
-type or code.
+## Submission
+- Loom: https://www.loom.com/share/f122f1c99eb54d5ea6302c097a5055e0
+- Repo: https://github.com/codingwithlebo/ts-advanced-assessment
+- Write-up: see WRITEUP.md
 
-## Rules
-- **No `any`, no `as any`, no `@ts-ignore`.** Reach for `unknown` + narrowing,
-  or a precise generic, instead.
-- **Do not edit `tsconfig.json`.** Strict mode stays on. Fix types, not config.
-- `// @ts-expect-error` lines are intentional — they prove a rule fires. Follow
-  the comment.
-- Do not change the dependency versions in `package.json`.
-
-## How you're graded
-Pass all three:
-```bash
-npm run typecheck   # zero errors
-npm test            # all tests pass
-npm run dev         # app runs
-```
-
-## Deliverable
-Push to a **public** GitHub repo and submit the link, plus a short **write-up**
-(a `WRITEUP.md` in the repo) answering, in your own words:
-- What does a generic constraint (`K extends keyof T`) buy you over `any`?
-- When would you use a mapped type vs a utility type like `Pick`?
-- What is the difference between `unknown` and `any`, and why is a type guard safer than a cast?
-- How does the `never` exhaustiveness check in the reducer protect you?
+## Author
+Malebo Nkuna
+Completion Date: 2 July 2026
